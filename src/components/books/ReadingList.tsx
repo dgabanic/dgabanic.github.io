@@ -82,6 +82,7 @@ const BOOKS: Book[] = [
   { date: 'October 2026', title: 'Of Boys and Men', author: 'Richard V. Reeves', audiobook: true },
   { date: 'October 2026', title: 'The Shadow of the Gods', author: 'John Gwynne' },
   { date: 'November 2026', title: 'A People\'s History of the United States', author: 'Howard Zinn' },
+  { date: 'November 2026', title: 'The Buffalo Hunter Hunter', author: 'Stephen Graham Jones' },
 ];
 
 // Currently reading is always the most recent non-audiobook.
